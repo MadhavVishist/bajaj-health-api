@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-generativeai
+python-dotenv
+pdf2image
+pillow
+requests
+pydantic
+python-multipart
